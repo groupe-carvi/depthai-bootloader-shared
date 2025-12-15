@@ -1,0 +1,16 @@
+name: depthai-bootloader-shared
+id: ari:cloud:compass:e489ce12-950f-402e-8d4e-940f40450fe5:component/d3e19302-71bb-4ac1-ba88-53bb212819ec/99a7dfb5-2d98-4920-b33b-e29f1b7272f5
+description: Shared code and data for depthai-bootloader
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/groupe-carvi/depthai-bootloader-shared
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
